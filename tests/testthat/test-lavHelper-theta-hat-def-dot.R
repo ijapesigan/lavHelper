@@ -1,8 +1,7 @@
 ## ---- test-lavHelper-theta-hat-def-dot
 lapply(
   X = 1,
-  FUN = function(i,
-                 text) {
+  FUN = function(i, text) {
     testthat::skip_on_cran()
     fit <- .TestFitReg()
     est <- lavaan::parameterEstimates(object = fit)[, "est"]

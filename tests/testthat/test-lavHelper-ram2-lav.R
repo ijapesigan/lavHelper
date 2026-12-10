@@ -1,8 +1,7 @@
 ## ---- test-lavHelper-ram2-lav
 lapply(
   X = 1,
-  FUN = function(i,
-                 text) {
+  FUN = function(i, text) {
     testthat::skip_on_cran()
     fit <- .TestFitMean()
     lav_mod <- lavaan::lavInspect(

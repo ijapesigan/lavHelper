@@ -1,8 +1,7 @@
 ## ---- test-lavHelper-theta-hat
 lapply(
   X = 1,
-  FUN = function(i,
-                 text) {
+  FUN = function(i, text) {
     testthat::skip_on_cran()
     fit <- .TestFitReg()
     thetahat <- ThetaHat(
@@ -16,7 +15,13 @@ lapply(
         testthat::expect_equal(
           object = names(x = thetahat),
           expected = c(
-            "est", "par_names", "def", "ceq", "cin", "fixed", "free"
+            "est",
+            "par_names",
+            "def",
+            "ceq",
+            "cin",
+            "fixed",
+            "free"
           )
         )
       }
@@ -27,7 +32,12 @@ lapply(
         testthat::expect_equal(
           object = names(x = fixed),
           expected = c(
-            "x1~~x1", "x1~~x2", "x1~~x3", "x2~~x2", "x2~~x3", "x3~~x3"
+            "x1~~x1",
+            "x1~~x2",
+            "x1~~x3",
+            "x2~~x2",
+            "x2~~x3",
+            "x3~~x3"
           )
         )
       }
@@ -97,8 +107,7 @@ lapply(
 ## ---- test-lavHelper-theta-hat-constraint
 lapply(
   X = 1,
-  FUN = function(i,
-                 text) {
+  FUN = function(i, text) {
     testthat::skip_on_cran()
     fit <- .TestFitReg(
       model = "

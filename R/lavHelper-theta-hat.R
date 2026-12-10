@@ -36,8 +36,10 @@
 #' @family Lavaan Helper Functions
 #' @keywords lavHelper parameters
 #' @export
-ThetaHat <- function(object,
-                     est = NULL) {
+ThetaHat <- function(
+  object,
+  est = NULL
+) {
   .ThetaHat(
     object = object,
     est = est

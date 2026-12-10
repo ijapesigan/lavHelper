@@ -35,9 +35,11 @@
 #' @family Lavaan Helper Functions
 #' @keywords lavHelper matrix
 #' @export
-RAM2Lav <- function(ram,
-                    lav_mod,
-                    standardized = FALSE) {
+RAM2Lav <- function(
+  ram,
+  lav_mod,
+  standardized = FALSE
+) {
   .RAM2Lav(
     ram = ram,
     lav_mod = lav_mod,
