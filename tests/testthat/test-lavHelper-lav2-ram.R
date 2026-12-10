@@ -1,8 +1,7 @@
 ## ---- test-lavHelper-lav2-ram
 lapply(
   X = 1,
-  FUN = function(i,
-                 text) {
+  FUN = function(i, text) {
     testthat::skip_on_cran()
     fit <- .TestFitMean()
     coef <- lavaan::coef(object = fit)

@@ -1,8 +1,7 @@
 ## ---- test-lavHelper-std-lav-dot
 lapply(
   X = 1,
-  FUN = function(i,
-                 text) {
+  FUN = function(i, text) {
     testthat::skip_on_cran()
     fit <- .TestFitMean()
     testthat::test_that(

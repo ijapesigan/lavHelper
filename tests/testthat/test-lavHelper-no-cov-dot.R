@@ -1,8 +1,7 @@
 ## ---- test-lavHelper-no-cov-dot
 lapply(
   X = 1,
-  FUN = function(i,
-                 text) {
+  FUN = function(i, text) {
     testthat::skip_on_cran()
     testthat::test_that(
       desc = paste(text, "k = 2"),
